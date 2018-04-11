@@ -1,6 +1,6 @@
 Shows all scenes in your Assets folder and its subfolders. Provides buttons to play it alone or additively as well as setting it as the quick play scene.
 
-**Note**: It is best to keep All Scenes list hidden when you don't need it to avoid performance issues. Because the scene search only runs if the list is currently open.
+**Note**: It is best to keep All Scenes list hidden when you don't need it to avoid performance issues. Because the scene search only runs if the All Scenes list is currently open.
 
 # Controls
 ### Scene Name
