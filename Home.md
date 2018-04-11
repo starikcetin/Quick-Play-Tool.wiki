@@ -15,7 +15,7 @@ The editor window is designed to compact itself as the width gets narrower, so a
 
 ![Narrow Layout](https://raw.githubusercontent.com/starikcetin/Quick-Play-Tool/repository_resources/wiki/window-layout/Narrow.PNG)
 
-## 1. Preferences Panel
+## 1. Preferences
 This is the panel on the top of the editor window that you can adjust your preferences.
 
 ### Show Paths
