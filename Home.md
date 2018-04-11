@@ -15,23 +15,14 @@ The editor window is designed to compact itself as the width gets narrower, so a
 
 ![Narrow Layout](https://raw.githubusercontent.com/starikcetin/Quick-Play-Tool/repository_resources/wiki/window-layout/Narrow.PNG)
 
-## 1. Preferences
-This is the panel on the top of the editor window that you can adjust your preferences.
+## 1: Preferences
+Wiki page: [Preferences](https://github.com/starikcetin/Quick-Play-Tool/wiki/Preferences)
 
-### Show Paths
-When enabled, the paths of scenes relative to assets folder will also be shown.
+## 2: Quick Play Scene
+Wiki page: [Quick Play Scene](https://github.com/starikcetin/Quick-Play-Tool/wiki/Quick-Play-Scene)
 
-### Show as Utility
-When enabled, the editor window will be shows as a [Utility Window](https://docs.unity3d.com/ScriptReference/EditorWindow.ShowUtility.html).
+## 3: All Scenes
+Wiki page: [All Scenes](https://github.com/starikcetin/Quick-Play-Tool/wiki/All-Scenes)
 
-### Close Scenes on Preset Load
-If enabled, current open scenes will be closed on loading of a preset. Asks for saving if scenes are modified.
-
-### Auto Compact
-Controls the automatic layout change of editor. Close this if you don't want the layout to change with the width.
-
-## 2. [Quick Play Scene](https://github.com/starikcetin/Quick-Play-Tool/wiki/Quick-Play-Scene)
-
-## 3. [All Scenes](https://github.com/starikcetin/Quick-Play-Tool/wiki/All-Scenes)
-
-## 4. [Presets](https://github.com/starikcetin/Quick-Play-Tool/wiki/Presets)
+## 4: Presets
+Wiki page: [Presets](https://github.com/starikcetin/Quick-Play-Tool/wiki/Presets)
