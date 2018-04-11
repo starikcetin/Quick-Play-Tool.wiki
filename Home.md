@@ -30,8 +30,8 @@ If enabled, current open scenes will be closed on loading of a preset. Asks for 
 ### Auto Compact
 Controls the automatic layout change of editor. Close this if you don't want the layout to change with the width.
 
-## 2. Quick Play
+## 2. [Quick Play Scene](https://github.com/starikcetin/Quick-Play-Tool/wiki/Quick-Play-Scene)
 
-## 3. All Scenes
+## 3. [All Scenes](https://github.com/starikcetin/Quick-Play-Tool/wiki/All-Scenes)
 
-## 4. Presets
+## 4. [Presets](https://github.com/starikcetin/Quick-Play-Tool/wiki/Presets)
