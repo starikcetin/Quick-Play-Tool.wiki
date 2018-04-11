@@ -9,8 +9,8 @@ Shows the scene name or path.
 ### Play button
 Closes all existing scenes, loads this scene, then starts the play mode. Asks for saving scenes beforehand.
 
-### Play Additive button
+### Play Additive button (PAd in narrow layout)
 Loads this scene as additive, then starts the play mode. Asks for saving scenes beforehand.
 
-### Set As Quick
+### Set As Quick (Set in narrow layout)
 Sets this scene as the _Quick Play_ scene.
