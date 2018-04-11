@@ -1,13 +1,5 @@
 Presets are groups of scenes that can be opened together additively.
 
-# Preference Items
-
-### Show Paths (P in narrow layout)
-Shows or hides the paths of scenes.
-
-### Close Scenes on Preset Load (CoP in narrow layout)
-If enabled, current open scenes will be closed on loading of a preset. Asks for saving if scenes are modified.
-
 # Controls
 
 ### Add Preset button (+ in narrow layout)
