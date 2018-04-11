@@ -9,14 +9,10 @@ The editor window is designed to compact itself as the width gets narrower, so a
 
 ![Narrow Layout](https://raw.githubusercontent.com/starikcetin/Quick-Play-Tool/repository_resources/wiki/window-layout/Narrow.PNG)
 
-## 1: Preferences
-Wiki page: [Preferences](https://github.com/starikcetin/Quick-Play-Tool/wiki/Preferences)
+### 1: [Preferences](https://github.com/starikcetin/Quick-Play-Tool/wiki/Preferences)
 
-## 2: Quick Play Scene
-Wiki page: [Quick Play Scene](https://github.com/starikcetin/Quick-Play-Tool/wiki/Quick-Play-Scene)
+### 2: [Quick Play Scene](https://github.com/starikcetin/Quick-Play-Tool/wiki/Quick-Play-Scene)
 
-## 3: All Scenes
-Wiki page: [All Scenes](https://github.com/starikcetin/Quick-Play-Tool/wiki/All-Scenes)
+### 3: [All Scenes](https://github.com/starikcetin/Quick-Play-Tool/wiki/All-Scenes)
 
-## 4: Presets
-Wiki page: [Presets](https://github.com/starikcetin/Quick-Play-Tool/wiki/Presets)
+### 4: [Presets](https://github.com/starikcetin/Quick-Play-Tool/wiki/Presets)
