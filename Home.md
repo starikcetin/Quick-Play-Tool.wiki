@@ -18,3 +18,6 @@ Here are the three stages of the editor window layout, parts that are functional
 ### 3: [All Scenes](https://github.com/starikcetin/Quick-Play-Tool/wiki/All-Scenes)
 
 ### 4: [Presets](https://github.com/starikcetin/Quick-Play-Tool/wiki/Presets)
+
+
+### [Unity Preferences Window Tab](https://github.com/starikcetin/Quick-Play-Tool/wiki/Unity-Preferences-Window-Tab)
