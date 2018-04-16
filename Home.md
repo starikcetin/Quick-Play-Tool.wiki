@@ -3,7 +3,7 @@ Quick Play Tool is a rich editor tool that speeds up scene switching and playtes
 # The Window
 The editor window is designed to compact itself as the width gets narrower, so all the content remains interactable. 
 
-Here are the three stages of the editor window layout, parts that are functionally same are marked with the same number:
+Here are the four stages of the editor window layout, parts that are functionally same are marked with the same number:
 
 ![Wide Layout](https://raw.githubusercontent.com/starikcetin/Quick-Play-Tool/repository_resources/wiki/window-layout/Wide.PNG)
 
