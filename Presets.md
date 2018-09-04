@@ -15,7 +15,7 @@ Can be edited. Saved automatically.
 Removes the preset. Asks for confirmation beforehand.
 
 ### Load button (L in narrow layout)
-Loads all the scenes in the preset additively.
+Loads all the scenes in the preset additively (Optionally closes all active scenes if _Close Scenes on Preset Load_ preference is active).
 
 ### - button
 Removes the scene from preset.
